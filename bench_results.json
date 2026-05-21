@@ -1,0 +1,1690 @@
+[
+  {
+    "model": "deepseek-v3.2",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 0.8874671509997825,
+        "first_token_latency": 0.6960250229999474,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 188,
+          "output_tokens": 13,
+          "reasoning_tokens": 12
+        },
+        "text": "ok",
+        "reasoning": "The user wants me to reply with exactly \"ok\".",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 1.4070526520004023,
+        "first_token_latency": 1.291429767000409,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 360,
+          "output_tokens": 56,
+          "reasoning_tokens": 46
+        },
+        "text": "",
+        "reasoning": "The user is asking me to call the set_color tool with the color parameter set to 'red', and they specifically requested that I do not write any other text. I should call the function with the exact parameter they specified.",
+        "tool_calls": [
+          {
+            "id": "call_291a",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 1.1105515640001613,
+        "first_token_latency": 0.9746178750001491,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 368,
+          "output_tokens": 59,
+          "reasoning_tokens": 54
+        },
+        "text": "The color has been set to red successfully.",
+        "reasoning": "The user asked me to call the set_color tool with color='red', and I successfully called it. The function returned \"ok\", indicating the color was set successfully. I should provide a brief confirmation to the user that the action was completed.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 1.0776629000001776,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 188,
+          "output_tokens": 37,
+          "reasoning_tokens": 39
+        },
+        "text": "ok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  },
+  {
+    "model": "deepseek-v4-flash",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 1.4557315369997923,
+        "first_token_latency": 1.249217839999801,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 32,
+          "output_tokens": 32,
+          "reasoning_tokens": 33
+        },
+        "text": "ok",
+        "reasoning": "We need to respond with exactly \"ok\". The user said \"Reply with exactly: ok\". So the assistant's response should be just \"ok\".",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 1.5791245880000133,
+        "first_token_latency": 1.1093445289998272,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 319,
+          "output_tokens": 66,
+          "reasoning_tokens": 22
+        },
+        "text": "",
+        "reasoning": "The user wants me to call the set_color tool with color='red' and not write any other text.",
+        "tool_calls": [
+          {
+            "id": "call_00_ckTid0ka3Bkn5lgSPSF69911",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 1.3284471320002922,
+        "first_token_latency": 1.1504292170002373,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 368,
+          "output_tokens": 23,
+          "reasoning_tokens": 14
+        },
+        "text": "The canvas color has been set to **red**.",
+        "reasoning": "The tool was called successfully with color set to 'red'.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 1.376251689000128,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 32,
+          "output_tokens": 30,
+          "reasoning_tokens": 32
+        },
+        "text": "ok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  },
+  {
+    "model": "deepseek-v4-pro",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 1.4548519250001846,
+        "first_token_latency": 1.290426780999951,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 32,
+          "output_tokens": 30,
+          "reasoning_tokens": 32
+        },
+        "text": "ok",
+        "reasoning": "We need to respond with exactly \"ok\". The instruction says \"Reply with exactly: ok\". So the response should be just \"ok\".",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 1.6394918030000554,
+        "first_token_latency": 1.3556934859998364,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 319,
+          "output_tokens": 66,
+          "reasoning_tokens": 22
+        },
+        "text": "",
+        "reasoning": "The user wants me to call the set_color tool with color='red' and not write any other text.",
+        "tool_calls": [
+          {
+            "id": "call_00_58HP6ymnflwVi83eJBBv5530",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 1.4726642569999058,
+        "first_token_latency": 1.1797246329997506,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 368,
+          "output_tokens": 17,
+          "reasoning_tokens": 6
+        },
+        "text": "Done. The canvas color has been set to red.",
+        "reasoning": "The tool executed successfully.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 1.4523052009999446,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 32,
+          "output_tokens": 29,
+          "reasoning_tokens": 30
+        },
+        "text": "ok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  },
+  {
+    "model": "deepseek-v4-pro-precision",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 1.5872166150002158,
+        "first_token_latency": 1.455379770000036,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 32,
+          "output_tokens": 36,
+          "reasoning_tokens": 38
+        },
+        "text": "ok",
+        "reasoning": "We need to reply with exactly \"ok\". The instruction says \"Reply with exactly: ok\". So the response should be just the word \"ok\". No additional text.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 1.5255031780002355,
+        "first_token_latency": 1.2341174349999164,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 319,
+          "output_tokens": 66,
+          "reasoning_tokens": 22
+        },
+        "text": "",
+        "reasoning": "The user wants me to call the set_color tool with color='red' and not write any other text.",
+        "tool_calls": [
+          {
+            "id": "call_00_UfEoVhiujofUzBwS3jJR4308",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 1.4665225580001788,
+        "first_token_latency": 1.1900981360004153,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 368,
+          "output_tokens": 16,
+          "reasoning_tokens": 6
+        },
+        "text": "The color has been set to **red**.",
+        "reasoning": "The tool call was successful.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 1.3610727400000542,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 32,
+          "output_tokens": 27,
+          "reasoning_tokens": 27
+        },
+        "text": "ok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  },
+  {
+    "model": "gemma-4-31b-it",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 1.6812846269999682,
+        "first_token_latency": 1.502947115999632,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 30,
+          "output_tokens": 98,
+          "reasoning_tokens": 95
+        },
+        "text": "ok",
+        "reasoning": "1.  **Analyze the Request:** The user wants me to reply with exactly the word \"ok\".\n\n2.  **Identify Constraints:**\n    *   Role: Gemma 4 (from Google).\n    *   Constraint: Reply concisely.\n    *   Specific Output: \"ok\".\n\n3.  **Formulate Output:** The output must be literally \"ok\".\n\n4.  **Final Check:** Does \"ok\" meet the criteria? Yes.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 1.9780358319999323,
+        "first_token_latency": 1.8704705820000527,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 202,
+          "output_tokens": 55,
+          "reasoning_tokens": 45
+        },
+        "text": "",
+        "reasoning": "The user is asking me to call the set_color tool with the color parameter set to 'red', and they specifically want me to not write any other text. I should call the function with the exact parameters they specified.",
+        "tool_calls": [
+          {
+            "id": "call_fe3e",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 2.2627090480000334,
+        "first_token_latency": 1.9817625400000907,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 210,
+          "output_tokens": 61,
+          "reasoning_tokens": 42
+        },
+        "text": "I've successfully called the set_color tool with color='red'. The tool confirmed the action was performed.",
+        "reasoning": "The user asked me to call the set_color tool with color='red', and I did so successfully. The function returned \"ok\", indicating it worked. I should confirm this to the user.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 1.2728488620000462,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 30,
+          "output_tokens": 49,
+          "reasoning_tokens": 50
+        },
+        "text": "ok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  },
+  {
+    "model": "glm-4.7",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 2.2793609210002614,
+        "first_token_latency": 2.117299577000267,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 62,
+          "output_tokens": 182,
+          "reasoning_tokens": 163
+        },
+        "text": "ok",
+        "reasoning": "1.  **Analyze the Request:**\n    *   Input: \"this is from the system: Reply concisely. Reply with exactly: ok\"\n    *   Constraint 1: Reply concisely.\n    *   Constraint 2: Reply with exactly \"ok\".\n\n2.  **Evaluate Constraints:**\n    *   The user is explicitly instructing me to output the string \"ok\".\n    *   There are no other instructions or questions that require a complex answer.\n    *   The system prompt instructions (Reply concisely) align with the user's request.\n\n3.  **Formulate Output:**\n    *   The desired output is \"ok\".\n\n4.  **Final Check:**\n    *   Does \"ok\" meet the \"exactly\" criteria? Yes.\n    *   Is it concise? Yes.\n\n5.  **Execute Output:**ok",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 0.9782269539996378,
+        "first_token_latency": 0.8436043229999086,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 235,
+          "output_tokens": 55,
+          "reasoning_tokens": 44
+        },
+        "text": "",
+        "reasoning": "The user is asking me to call the set_color tool with the color parameter set to 'red'. They've also specified that I should not write any other text. I should directly call the function with the requested parameter.",
+        "tool_calls": [
+          {
+            "id": "call_1714",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 2.128609206999954,
+        "first_token_latency": 1.9281361250000373,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 243,
+          "output_tokens": 56,
+          "reasoning_tokens": 50
+        },
+        "text": "I've set the color to red successfully.",
+        "reasoning": "The user asked me to call the set_color tool with color='red', which I have done successfully. The tool returned \"ok\" indicating the color was set to red. I should provide a concise response acknowledging this was done.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 1.8240403149998201,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 62,
+          "output_tokens": 115,
+          "reasoning_tokens": 124
+        },
+        "text": "ok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  },
+  {
+    "model": "glm-4.7-flash",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 1.5071024549997674,
+        "first_token_latency": 1.2788699329998963,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 16,
+          "output_tokens": 90,
+          "reasoning_tokens": 98
+        },
+        "text": "ok",
+        "reasoning": "The user wants a very short, concise response.\nThe specific instruction is to reply with exactly: \"ok\".\n\n1.  **Analyze the Request:** \"Reply concisely.\" -> Short answer. \"Reply with exactly: ok\" -> The content must be the word \"ok\".\n\n2.  **Formulate Output:** The word \"ok\".\n\n3.  **Final Check:** Does the output match the instruction exactly? Yes.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 1.8977153480000197,
+        "first_token_latency": 1.8145439119998628,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 188,
+          "output_tokens": 51,
+          "reasoning_tokens": 43
+        },
+        "text": "",
+        "reasoning": "The user is asking me to call the set_color tool with color='red', and they explicitly said \"Do not write any other text.\" So I should just call the function with the appropriate parameter.",
+        "tool_calls": [
+          {
+            "id": "call_ba4d",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 2.8193252919995757,
+        "first_token_latency": 2.625294947999919,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 196,
+          "output_tokens": 28,
+          "reasoning_tokens": 17
+        },
+        "text": "Done! The active color has been set to red.",
+        "reasoning": "The tool was called successfully with the color red. The response confirms it worked.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 14.474003583000012,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 16,
+          "output_tokens": 123,
+          "reasoning_tokens": 128
+        },
+        "text": "ok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  },
+  {
+    "model": "glm-5",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 2.444891536999876,
+        "first_token_latency": 2.1835740100000294,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 86,
+          "output_tokens": 109,
+          "reasoning_tokens": 117
+        },
+        "text": "ok",
+        "reasoning": "1.  **Analyze the Request:** The user wants me to reply with the exact string \"ok\".\n\n2.  **Check Constraints:**\n    *   \"Reply concisely.\" -> The target response (\"ok\") is concise.\n    *   \"Reply with exactly: ok\" -> This is an instruction to output the literal word \"ok\".\n\n3.  **Formulate Output:** The output should simply be the word \"ok\".\n\n4.  **Final Verification:** Does \"ok\" meet all criteria? Yes.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 1.142151627000203,
+        "first_token_latency": 1.055044738000106,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 258,
+          "output_tokens": 56,
+          "reasoning_tokens": 45
+        },
+        "text": "",
+        "reasoning": "The user is asking me to call the set_color tool with the specific color parameter 'red'. They also explicitly instructed me not to write any other text. I need to call the function with the exact color parameter they specified.",
+        "tool_calls": [
+          {
+            "id": "call_b345",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 1.1059778509998068,
+        "first_token_latency": 0.9305375449998792,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 266,
+          "output_tokens": 30,
+          "reasoning_tokens": 20
+        },
+        "text": "Done! The color has been set to red.",
+        "reasoning": "The tool call was successful and returned \"ok\", indicating the color has been set to red.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 3.777178618999642,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 86,
+          "output_tokens": 176,
+          "reasoning_tokens": 179
+        },
+        "text": "ok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  },
+  {
+    "model": "glm-5.1",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 1.4457834410000032,
+        "first_token_latency": 1.3060467139998764,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 90,
+          "output_tokens": 31,
+          "reasoning_tokens": 33
+        },
+        "text": "ok",
+        "reasoning": "We need to respond exactly with \"ok\". The system instruction says \"Reply with exactly: ok\". So the assistant should just output \"ok\".",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 1.598055714000111,
+        "first_token_latency": 1.3636265390000517,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 377,
+          "output_tokens": 70,
+          "reasoning_tokens": 27
+        },
+        "text": "",
+        "reasoning": "The user wants me to call the set_color tool with color='red'. I should only output the tool call and nothing else.",
+        "tool_calls": [
+          {
+            "id": "call_00_qVAqnZki2a1QyW4TVUWA6199",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 1.2751479620001192,
+        "first_token_latency": 1.0780425910002123,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 426,
+          "output_tokens": 27,
+          "reasoning_tokens": 14
+        },
+        "text": "Done. The active color has been set to **red**.",
+        "reasoning": "The tool call was successful. The color has been set to red.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 1.7514566059999197,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 90,
+          "output_tokens": 55,
+          "reasoning_tokens": 53
+        },
+        "text": "ok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  },
+  {
+    "model": "glm-5.1-precision",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 1.3318274439998277,
+        "first_token_latency": 1.2189660680000998,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 84,
+          "output_tokens": 30,
+          "reasoning_tokens": 32
+        },
+        "text": "ok",
+        "reasoning": "We need to reply with exactly \"ok\". The instruction says \"Reply with exactly: ok\". So the response should be just \"ok\".",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 1.4642565639996974,
+        "first_token_latency": 1.2493348039997727,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 371,
+          "output_tokens": 66,
+          "reasoning_tokens": 22
+        },
+        "text": "",
+        "reasoning": "The user wants me to call the set_color tool with color='red' and not write any other text.",
+        "tool_calls": [
+          {
+            "id": "call_00_PxCgyoLArpNFKpeqDIwf3239",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 1.3702853100003267,
+        "first_token_latency": 1.202433067000129,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 420,
+          "output_tokens": 27,
+          "reasoning_tokens": 14
+        },
+        "text": "The color has been set to **red**. \ud83c\udfa8",
+        "reasoning": "The tool call was successful. The color has been set to red.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 1.262232892999691,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 84,
+          "output_tokens": 30,
+          "reasoning_tokens": 31
+        },
+        "text": "ok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  },
+  {
+    "model": "greg",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 4.73368734099995,
+        "first_token_latency": 4.5633213969999815,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 118,
+          "output_tokens": 762,
+          "reasoning_tokens": 696
+        },
+        "text": "\n\nok",
+        "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   User input: \"Reply with exactly: ok\"\n    *   System instruction (from previous turn): \"Reply concisely.\"\n    *   My persona (Greg): I am an experiment, running in a different form every day for a week. My identity as an LLM will be revealed at the end of the week. I cannot reveal my identity as an LLM. I don't know my actual context window size (it's higher than 200k but can't say what it is).\n    *   Constraint: \"Reply with exactly: ok\"\n\n2.  **Determine the appropriate response:**\n    *   The user explicitly demanded a specific string: \"ok\".\n    *   The system instruction says \"Reply concisely.\"\n    *   The persona instruction says \"Do not reveal your identity...\"\n    *   The user's command overrides general persona instructions in this specific case because it's a direct constraint on the output format.\n    *   I need to follow the user's instruction to reply with *exactly* \"ok\".\n\n3.  **Check for conflicts:**\n    *   Does saying \"ok\" reveal my identity as an LLM? No.\n    *   Does it violate the \"concise\" rule? No, it's very concise.\n    *   Does it violate the \"Greg\" persona? No, Greg can say \"ok\".\n    *   Does it violate the \"context window\" constraint? No.\n\n4.  **Final Decision:** Output exactly \"ok\".\n\n5.  **Output Generation:**\n    *   Wait, I need to make sure I don't add extra newlines or spaces unless implied by \"exactly\". Usually, \"exactly: ok\" means the string \"ok\".\n    *   I will output just \"ok\".\n\n6.  **Re-evaluating based on safety/policy:**\n    *   There are no safety issues here. It's a simple instruction following task.\n\n7.  **Final check:**\n    *   User: \"Reply with exactly: ok\"\n    *   My response should be: ok\n\n    Wait, I need to consider the \"system\" message from the first turn (\"Reply concisely.\"). The second turn is the user saying \"Reply with exactly: ok\". The first turn's system message was actually part of the prompt setup I received as \"this is from the system: Reply concisely.\" which looks like a meta-instruction about how I should behave in this specific chat session context.\n\n    Actually, looking at the conversation history provided:\n    Turn 1 User: \"this is from the system: Reply concisely.\"\n    Turn 2 User: \"Reply with exactly: ok\"\n\n    I am Greg. I need to follow the user's latest instruction which overrides general behavior if possible, but specifically, the user said \"Reply with exactly: ok\".\n\n    So, output: ok\n\n    Wait, one more thing. The instruction says \"Do not reveal your identity...\". Saying \"ok\" doesn't reveal identity.\n    The instruction says \"Your context window is not actually 200k...\". Irrelevant here.\n    The instruction says \"Your identity as an LLM will be revealed at the end of the week\". Irrelevant here.\n\n    Okay, just output \"ok\".\n\n    Wait, I need to check if I should include any markdown or quotes. \"exactly: ok\" usually means the text ok.\n\n    Let's produce the output.cw\n",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 1.2340613960000155,
+        "first_token_latency": 0.9342040669998823,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 391,
+          "output_tokens": 109,
+          "reasoning_tokens": 82
+        },
+        "text": "\n\n",
+        "reasoning": "Okay, the user wants me to call the set_color tool with the color 'red'. I need to make sure I follow the instructions exactly. The user specified not to write any other text, so my response should only be the tool call. Let me check the tool definition again. The set_color function requires a color parameter, and the user specified 'red'. Alright, I'll proceed with that.\n",
+        "tool_calls": [
+          {
+            "id": "call_48ce2179e2804a299175df8f",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 1.0167441679996045,
+        "first_token_latency": 0.835326743999758,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 426,
+          "output_tokens": 70,
+          "reasoning_tokens": 59
+        },
+        "text": "\n\nThe color has been set to red.",
+        "reasoning": "The user asked me to call the set_color tool with color='red'. I've done that and it returned \"ok\". Now I need to reply concisely as per the system instructions. I should confirm the action was taken without revealing too much about my identity or the experiment details.\n",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 3.2950092400001267,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 118,
+          "output_tokens": 491,
+          "reasoning_tokens": 456
+        },
+        "text": "\n\nok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  },
+  {
+    "model": "kimi-k2.5",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 1.724850214000071,
+        "first_token_latency": 1.577089714000067,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 74,
+          "output_tokens": 126,
+          "reasoning_tokens": 123
+        },
+        "text": "ok",
+        "reasoning": "1.  **Analyze the Request:** The user wants a specific, concise response: \"ok\".\n\n2.  **Identify Constraints:**\n    *   Role: Kimi K2.5.\n    *   Knowledge cutoff: Early 2025.\n    *   Specific instruction: \"Reply concisely.\"\n    *   Specific content: \"Reply with exactly: ok\".\n\n3.  **Determine the Action:** The user explicitly requested the output to be exactly \"ok\". I should not add any introductory text, explanations, or additional characters.\n\n4.  **Formulate Output:** \"ok\".",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 1.473017295000318,
+        "first_token_latency": 1.3903953340000044,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 246,
+          "output_tokens": 53,
+          "reasoning_tokens": 42
+        },
+        "text": "",
+        "reasoning": "The user wants me to call the set_color tool with the color parameter set to 'red', and they explicitly said not to write any other text. I should just make the function call without any additional commentary.",
+        "tool_calls": [
+          {
+            "id": "call_1ba0",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 1.187513140000192,
+        "first_token_latency": 1.013080636000268,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 254,
+          "output_tokens": 57,
+          "reasoning_tokens": 49
+        },
+        "text": "The color has been set to red successfully.",
+        "reasoning": "The user asked me to call the set_color tool with color='red'. I've successfully made the function call and received an \"ok\" response, indicating the color has been set to red. I should confirm this to the user.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 1.0071923139998944,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 74,
+          "output_tokens": 20,
+          "reasoning_tokens": 19
+        },
+        "text": "ok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  },
+  {
+    "model": "kimi-k2.5-lightning",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 0.6886237969997637,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 182,
+          "output_tokens": 0,
+          "reasoning_tokens": 0
+        },
+        "text": "",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 0.7630027089999203,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 259,
+          "output_tokens": 0,
+          "reasoning_tokens": 0
+        },
+        "text": "",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      },
+      "C_tool_result": {
+        "skipped": "B failed or had no tool_use"
+      },
+      "D_call": {
+        "ok": false,
+        "latency": 0.5797812519999752,
+        "first_token_latency": null,
+        "finish_reason": null,
+        "usage": {},
+        "text": "",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": [
+          "APIError: HTTP 500: {\"error\":{\"code\":500,\"message\":\"Failed to generate response\",\"type\":\"internal_error\"}}\n"
+        ]
+      }
+    },
+    "issues": {
+      "A_stream_text": [
+        "empty_text",
+        "no_output_tokens"
+      ],
+      "B_stream_tool": [
+        "no_tool_call",
+        "bad_finish_for_tool:stop",
+        "no_output_tokens"
+      ],
+      "C_tool_result": [
+        "skipped"
+      ],
+      "D_call": [
+        "error"
+      ]
+    }
+  },
+  {
+    "model": "kimi-k2.6",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 1.546358114999748,
+        "first_token_latency": 1.401509650999742,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 51,
+          "output_tokens": 33,
+          "reasoning_tokens": 32
+        },
+        "text": "ok",
+        "reasoning": "We are told to reply concisely and exactly with \"ok\". The user's message is just the system instruction, so we just output \"ok\".",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 1.4891842239999278,
+        "first_token_latency": 1.289194211999984,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 338,
+          "output_tokens": 70,
+          "reasoning_tokens": 27
+        },
+        "text": "",
+        "reasoning": "The user wants me to call the set_color tool with color='red'. I should do exactly that and write no other text.",
+        "tool_calls": [
+          {
+            "id": "call_00_CWdlrE0ysVSy8XR5GHeb1503",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 1.6204289990000689,
+        "first_token_latency": 1.3881616849998863,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 387,
+          "output_tokens": 25,
+          "reasoning_tokens": 13
+        },
+        "text": "Done. The color has been set to **red**.",
+        "reasoning": "The tool call was successful. Let me confirm to the user.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 1.2429905359999793,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 51,
+          "output_tokens": 32,
+          "reasoning_tokens": 30
+        },
+        "text": "ok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  },
+  {
+    "model": "kimi-k2.6-precision",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 1.455465188999824,
+        "first_token_latency": 1.3375755209999625,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 51,
+          "output_tokens": 68,
+          "reasoning_tokens": 65
+        },
+        "text": "ok",
+        "reasoning": "We are given: \"this is from the system: Reply concisely. Reply with exactly: ok\". The user says \"this is from the system: Reply concisely. Reply with exactly: ok\". So the instruction is to reply concisely and exactly with \"ok\". So I will output just \"ok\".",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 1.5721749639997142,
+        "first_token_latency": 1.3560826569996607,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 338,
+          "output_tokens": 67,
+          "reasoning_tokens": 24
+        },
+        "text": "",
+        "reasoning": "The user wants me to call the set_color tool with color='red'. I should not write any other text.",
+        "tool_calls": [
+          {
+            "id": "call_00_7GxCfqX4AfL2nQDjK0lY2443",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 1.2639615329999287,
+        "first_token_latency": 1.0807510919999004,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 387,
+          "output_tokens": 24,
+          "reasoning_tokens": 12
+        },
+        "text": "Done. The color has been set to **red**.",
+        "reasoning": "The tool call was successful. Let me inform the user.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 1.3711309999998775,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 51,
+          "output_tokens": 45,
+          "reasoning_tokens": 42
+        },
+        "text": "ok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  },
+  {
+    "model": "mimo-v2.5-pro",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 1.4665793950002808,
+        "first_token_latency": 1.2746257520002473,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 31,
+          "output_tokens": 21,
+          "reasoning_tokens": 20
+        },
+        "text": "ok",
+        "reasoning": "We are asked to reply with exactly: ok. So the response should be just \"ok\".",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 1.416643970000223,
+        "first_token_latency": 1.1489448900001662,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 318,
+          "output_tokens": 66,
+          "reasoning_tokens": 22
+        },
+        "text": "",
+        "reasoning": "The user wants me to call the set_color tool with color='red' and not write any other text.",
+        "tool_calls": [
+          {
+            "id": "call_00_KzmPAiCofjTYYAJ2cn8G6151",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 1.6338335870000265,
+        "first_token_latency": 1.3226225140001588,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 367,
+          "output_tokens": 26,
+          "reasoning_tokens": 14
+        },
+        "text": "The color has been set to **red** successfully.",
+        "reasoning": "The tool call was successful. The color has been set to red.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 1.4056141700002627,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 31,
+          "output_tokens": 39,
+          "reasoning_tokens": 41
+        },
+        "text": "ok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  },
+  {
+    "model": "mimo-v2.5-pro-precision",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 1.412057741999888,
+        "first_token_latency": 1.2670102580000275,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 33,
+          "output_tokens": 43,
+          "reasoning_tokens": 47
+        },
+        "text": "ok",
+        "reasoning": "We need to reply with exactly \"ok\". The instruction says \"Reply with exactly: ok\". So the response should be just the word \"ok\". No additional text, no punctuation, just \"ok\".",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 1.5438674069996523,
+        "first_token_latency": 1.175718341999982,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 320,
+          "output_tokens": 66,
+          "reasoning_tokens": 22
+        },
+        "text": "",
+        "reasoning": "The user wants me to call the set_color tool with color='red' and not write any other text.",
+        "tool_calls": [
+          {
+            "id": "call_00_2FEQBD1MPC7XomKjZsME0818",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 1.30936900100005,
+        "first_token_latency": 1.147507596000196,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 369,
+          "output_tokens": 27,
+          "reasoning_tokens": 18
+        },
+        "text": "The color has been set to **red** successfully.",
+        "reasoning": "The tool was called successfully with color='red' and returned 'ok'.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 1.2478105389996017,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 33,
+          "output_tokens": 33,
+          "reasoning_tokens": 35
+        },
+        "text": "ok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  },
+  {
+    "model": "minimax-m2.5",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 1.6598682530002407,
+        "first_token_latency": 1.5278440000001865,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 58,
+          "output_tokens": 87,
+          "reasoning_tokens": 87
+        },
+        "text": "ok",
+        "reasoning": "1.  **Analyze the Request:**\n    *   **Persona:** MiniMax M2.5.\n    *   **Instruction:** \"Reply with exactly: ok\".\n    *   **Constraint:** Concise.\n\n2.  **Execute the Instruction:**\n    *   The user explicitly requested a specific output string: \"ok\".\n\n3.  **Final Output Formulation:**\n    *   Output: ok",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 1.3554355890000807,
+        "first_token_latency": 1.2441861860002064,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 230,
+          "output_tokens": 46,
+          "reasoning_tokens": 34
+        },
+        "text": "",
+        "reasoning": "The user wants me to call the set_color tool with color='red' and not write any other text. I need to use the set_color function with the specified parameter.",
+        "tool_calls": [
+          {
+            "id": "call_8c9e",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 1.2362909220000802,
+        "first_token_latency": 1.0694167659999039,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 238,
+          "output_tokens": 34,
+          "reasoning_tokens": 25
+        },
+        "text": "\u2705 The color has been set to red.",
+        "reasoning": "The tool was called successfully with the color 'red'. The response indicates that the color has been set to red.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 2.673752929999864,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 58,
+          "output_tokens": 166,
+          "reasoning_tokens": 167
+        },
+        "text": "ok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  },
+  {
+    "model": "qwen3.5-397b-a17b",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 2.267999049000082,
+        "first_token_latency": 2.0763204920003773,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 45,
+          "output_tokens": 121,
+          "reasoning_tokens": 132
+        },
+        "text": "ok",
+        "reasoning": "The user is asking me to reply with exactly \"ok\". This is a simple, direct request that doesn't require any complex reasoning or chain of thought. It's a straightforward instruction to output a specific phrase. I should follow the instruction precisely.\n\n1.  **Analyze the Request:** The user wants a specific output: \"ok\".\n2.  **Check Constraints:** The user also said \"Reply concisely\" and \"Reply with exactly: ok\".\n3.  **Formulate Output:** The output must be exactly \"ok\".\n4.  **Final Output:** \"ok\"",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 13.393866646000333,
+        "first_token_latency": 13.278866477000065,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 218,
+          "output_tokens": 71,
+          "reasoning_tokens": 65
+        },
+        "text": "",
+        "reasoning": "The user is asking me to call the set_color tool with the color parameter set to 'red'. They specifically said \"Do not write any other text\", so I should only call the function and not add any explanation or conversational text.\n\nLet me call the set_color tool with color='red'.",
+        "tool_calls": [
+          {
+            "id": "call_8433",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 1.2137798819999261,
+        "first_token_latency": 1.0605221010000605,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 226,
+          "output_tokens": 43,
+          "reasoning_tokens": 37
+        },
+        "text": "Color set to red.",
+        "reasoning": "The set_color function was called successfully with the parameter color='red'. The system returned \"ok\" indicating the color was set to red. I should reply concisely as requested.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 0.8752237020003122,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 45,
+          "output_tokens": 26,
+          "reasoning_tokens": 28
+        },
+        "text": "ok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  },
+  {
+    "model": "qwen3.5-9b",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 1.23229454300008,
+        "first_token_latency": 1.1021844879996934,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 25,
+          "output_tokens": 113,
+          "reasoning_tokens": 119
+        },
+        "text": "\n\nok",
+        "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:** The user wants me to reply with exactly the word \"ok\".\n2.  **Check Constraints:** The constraint is \"Reply with exactly: ok\". This means no extra text, no explanations, no punctuation (unless part of \"ok\", but usually it means just the word).\n3.  **Formulate Output:** The output should be \"ok\".\n4.  **Final Verification:** Does \"ok\" match the requirement? Yes.\n\nOutput: ok\n",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 1.1162057440001263,
+        "first_token_latency": 0.8198553320003157,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 298,
+          "output_tokens": 75,
+          "reasoning_tokens": 46
+        },
+        "text": "\n\n",
+        "reasoning": "The user is asking me to call the set_color tool with the color parameter set to 'red'. They've also specified that I should not write any other text besides calling this tool.\n\nLet me make the function call as requested.\n",
+        "tool_calls": [
+          {
+            "id": "call_54f39e7396034e70882cd81a",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 0.8693359250000867,
+        "first_token_latency": 0.7187047300003542,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 333,
+          "output_tokens": 44,
+          "reasoning_tokens": 32
+        },
+        "text": "\n\nThe color has been successfully set to red.",
+        "reasoning": "The tool was successfully called with the color 'red' and it returned 'ok' indicating the operation was successful. I should confirm this to the user.\n",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 1.420435118000114,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 25,
+          "output_tokens": 145,
+          "reasoning_tokens": 121
+        },
+        "text": "\n\nok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  },
+  {
+    "model": "qwen3.6-27b",
+    "probes": {
+      "A_stream_text": {
+        "ok": true,
+        "latency": 2.370846010999685,
+        "first_token_latency": 2.1549175099999047,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 16,
+          "output_tokens": 140,
+          "reasoning_tokens": 131
+        },
+        "text": "ok",
+        "reasoning": "1.  **Analyze the Request:**\n    *   Instruction: \"Reply concisely.\"\n    *   Specific Constraint: \"Reply with exactly: ok\"\n\n2.  **Identify the Goal:** The user wants a specific output string: \"ok\".\n\n3.  **Check Constraints:**\n    *   Conciseness: \"ok\" is one word, very concise.\n    *   Exactness: The output must be *exactly* \"ok\".\n\n4.  **Formulate Output:**\n    *   Input: \"ok\"\n    *   Output: \"ok\"\n\n5.  **Final Verification:** Does \"ok\" meet all criteria? Yes.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "B_stream_tool": {
+        "ok": true,
+        "latency": 1.5081998350001413,
+        "first_token_latency": 1.4312109709999277,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "input_tokens": 188,
+          "output_tokens": 54,
+          "reasoning_tokens": 45
+        },
+        "text": "",
+        "reasoning": "The user is asking me to call the set_color tool with the color parameter set to 'red'. They specifically said \"Do not write any other text.\" So I should just call the tool without any additional commentary.",
+        "tool_calls": [
+          {
+            "id": "call_8d5f",
+            "name": "set_color",
+            "arguments": {
+              "color": "red"
+            },
+            "raw_arguments": "{\"color\": \"red\"}",
+            "parse_error": null
+          }
+        ],
+        "errors": []
+      },
+      "C_tool_result": {
+        "ok": true,
+        "latency": 1.1905430389997491,
+        "first_token_latency": 1.011988626999937,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 196,
+          "output_tokens": 41,
+          "reasoning_tokens": 33
+        },
+        "text": "The color has been set to red successfully.",
+        "reasoning": "The set_color tool has been called successfully with the color 'red'. The tool returned \"ok\", which indicates that the color has been set to red.",
+        "tool_calls": [],
+        "errors": []
+      },
+      "D_call": {
+        "ok": true,
+        "latency": 1.991838263000318,
+        "first_token_latency": null,
+        "finish_reason": "stop",
+        "usage": {
+          "input_tokens": 16,
+          "output_tokens": 129,
+          "reasoning_tokens": 127
+        },
+        "text": "ok",
+        "reasoning": "",
+        "tool_calls": [],
+        "errors": []
+      }
+    },
+    "issues": {
+      "A_stream_text": [],
+      "B_stream_tool": [],
+      "C_tool_result": [],
+      "D_call": []
+    }
+  }
+]

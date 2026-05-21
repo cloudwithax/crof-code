@@ -1,0 +1,232 @@
+/* crof code Textual stylesheet
+ *
+ * Palette — keep these two anchors in sync with widgets.PURPLE/BLUE and
+ * app._BANNER_COLORS so the whole app reads as one piece.
+ *   purple #c084fc — borders, modal titles, idle state
+ *   blue   #60a5fa — focus state, primary buttons
+ */
+
+$primary: #c084fc;
+$accent: #60a5fa;
+
+Screen {
+    layout: vertical;
+}
+
+#main {
+    layout: horizontal;
+    height: 1fr;
+}
+
+ConvLog {
+    width: 1fr;
+    height: 1fr;
+    padding: 0 1;
+    background: $surface;
+}
+
+ConvLog > Static {
+    margin: 0 0 1 0;
+}
+
+ToolCallBlock:hover {
+    background: $boost;
+}
+
+UserMessageBlock:hover {
+    background: $boost;
+}
+
+MessageActionScreen {
+    align: center middle;
+}
+
+MessageActionScreen > #dialog {
+    width: 70;
+    height: auto;
+    border: round $primary;
+    background: $surface;
+    padding: 1 2;
+}
+
+MessageActionScreen #title {
+    text-style: bold;
+    color: $primary;
+    margin-bottom: 1;
+}
+
+MessageActionScreen #msg-preview {
+    margin-bottom: 1;
+}
+
+MessageActionScreen #warn {
+    margin-bottom: 1;
+}
+
+MessageActionScreen #buttons {
+    height: auto;
+    align: right middle;
+}
+
+MessageActionScreen Button {
+    margin-left: 1;
+}
+
+TodosPanel {
+    width: 36;
+    background: $boost;
+    border-left: solid $primary;
+    padding: 0 1;
+}
+
+TodosPanel > Static {
+    margin: 0;
+}
+
+#input-row {
+    height: auto;
+    background: $surface;
+    border-top: solid $primary;
+    padding: 0;
+}
+
+#prompt-marker {
+    width: auto;
+    height: 1;
+    color: $accent;
+    padding: 0 1;
+    text-style: bold;
+}
+
+CommandAutocomplete {
+    height: auto;
+    max-height: 12;
+    background: $surface;
+    border: none;
+    border-bottom: solid $primary;
+    padding: 0;
+    overflow-y: auto;
+}
+
+InputBar {
+    height: 5;
+    max-height: 10;
+    border: round $primary;
+    background: $surface;
+    padding: 0 1;
+}
+
+InputBar:focus {
+    border: round $accent;
+}
+
+StatusFooter {
+    height: 1;
+    background: $primary-background;
+    color: $text-muted;
+    padding: 0 1;
+}
+
+/* modals */
+
+ConfirmScreen {
+    align: center middle;
+}
+
+ConfirmScreen > #dialog {
+    width: 60;
+    height: auto;
+    border: thick $warning;
+    background: $surface;
+    padding: 1 2;
+}
+
+ConfirmScreen #title {
+    text-style: bold;
+    color: $warning;
+    margin-bottom: 1;
+}
+
+ConfirmScreen #detail {
+    color: $text;
+    margin-bottom: 1;
+}
+
+ConfirmScreen #buttons {
+    height: auto;
+    align: right middle;
+}
+
+ConfirmScreen Button {
+    margin-left: 1;
+}
+
+ModelPickerScreen {
+    align: center middle;
+}
+
+ModelPickerScreen > #dialog {
+    width: 80;
+    height: 30;
+    border: round $primary;
+    background: $surface;
+    padding: 1 2;
+}
+
+ModelPickerScreen #title {
+    text-style: bold;
+    color: $primary;
+    margin-bottom: 1;
+}
+
+ModelPickerScreen ListView {
+    height: 1fr;
+}
+
+ModelPickerScreen ListView > ListItem.--highlight {
+    background: $accent 25%;
+}
+
+OnboardingScreen {
+    align: center middle;
+}
+
+OnboardingScreen > #dialog {
+    width: 72;
+    height: auto;
+    border: round $primary;
+    background: $surface;
+    padding: 1 2;
+}
+
+OnboardingScreen #title {
+    text-style: bold;
+    color: $primary;
+    margin-bottom: 1;
+}
+
+OnboardingScreen #hint {
+    color: $text-muted;
+    margin-bottom: 1;
+}
+
+OnboardingScreen Input {
+    margin-bottom: 1;
+}
+
+OnboardingScreen #buttons {
+    height: auto;
+    align: right middle;
+}
+
+HelpScreen {
+    align: center middle;
+}
+
+HelpScreen > #dialog {
+    width: 80;
+    height: 30;
+    border: round $primary;
+    background: $surface;
+    padding: 1 2;
+}
