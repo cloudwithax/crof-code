@@ -3,34 +3,44 @@
 </p>
 
 <p align="center">
+  An extended coding agent built on crof.ai
+</p>
+
+<p align="center">
   <a href="https://pypi.org/project/crof-code/"><img src="https://img.shields.io/pypi/v/crof-code?color=8A2BE2&label=%20" alt="PyPI"></a>
   <a href="https://pypi.org/project/crof-code/"><img src="https://img.shields.io/pypi/pyversions/crof-code?color=8A2BE2&label=%20" alt="Python versions"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-8A2BE2" alt="MIT"></a>
 </p>
 
+<p align="center">
+  <a href="#features">Features</a> •
+  <a href="#installation">Installation</a> •
+  <a href="#commands">Commands</a> •
+  <a href="#mcp-servers">MCP</a> •
+  <a href="#skills">Skills</a> •
+  <a href="#license">License</a>
+</p>
+
 ---
 
-## What this is
+## Features
 
-Crof Code is a coding agent that runs in your terminal. Give it a prompt, and it reads files, edits code, runs shell commands, searches the web — the usual developer stuff, minus the context switching.
+- **Textual TUI** — a proper terminal app instead of raw stdout. Streaming markdown, slash command autocomplete, the whole deal.
+- **MCP support** built in. Plug in any server that speaks the Model Context Protocol — web search, databases, internal APIs, whatever you have.
+- **Skills system** — drop a markdown file in `~/.crof/skills/` and the agent loads it as system context on startup.
+- **LSP integration** — starts your language servers automatically and checks for errors after every file edit. The agent fixes what it broke before you notice.
+- **Session management** — JSONL logs, full-text recall/search, message compaction, and session resume.
+- **Plan mode** — the agent can only read files and discuss approaches. No edits, no shell commands.
+- **YOLO mode** — skip confirmation prompts when you're feeling dangerous.
 
-It started as a fork of [Claude Code](https://github.com/anthropics/claude-code) but it's drifted in its own direction over time:
-
-- A **Textual TUI** instead of raw terminal output. The chat interface, streaming markdown, and slash command autocomplete live inside a proper app.
-- **MCP support** built in. You can plug in any server that speaks the Model Context Protocol — web search, databases, internal APIs, whatever you have.
-- **Skills** for extending the agent's instructions. Drop a markdown file in `~/.crof/skills/` and the agent loads it as system context on startup.
-- **LSP integration** so the agent can check for compile errors after editing files (and fix them before you notice).
-- **Session management** with JSONL logs, recall/search, compaction, and session resume.
-- A **plan mode** where the agent can only read files and discuss approaches - no edits, no shell commands.
-
-## Quick start
+## Installation
 
 ```bash
 pip install crof-code
 crof
 ```
 
-First run walks you through setting an API key and picking a model. After that you're in the TUI and can start asking for things.
+First run walks you through setting an API key and picking a model. After that you're in the TUI and you can start asking for things.
 
 ### From source
 
@@ -43,7 +53,7 @@ crof
 
 ## Commands
 
-All the slash commands available inside the session:
+Slash commands available inside the session:
 
 | Command | What it does |
 |---|---|
@@ -64,11 +74,11 @@ For the full list, type `/help` in the TUI.
 
 Crof Code looks for config in standard XDG locations (`~/.config/crof/` on Linux, `~/Library/Application Support/crof/` on macOS). You can change most settings from within the session using slash commands.
 
-The agent also reads a `CROF.md` file in your project root if one exists - it injects the contents as system context so you can set project conventions and notes.
+The agent also reads a `CROF.md` file in your project root if one exists — it injects the contents as system context so you can set project conventions and notes.
 
-## MCP servers
+## MCP Servers
 
-You can add MCP servers with:
+Add MCP servers from the command line:
 
 ```bash
 crof mcp add my-server --command npx --arg @my/mcp-server
@@ -79,13 +89,13 @@ Or from inside the TUI with `/mcp add`. See `/mcp help` for all the flags.
 
 ## Skills
 
-Skills are markdown files in `~/.crof/skills/` or `<project>/.crof/skills/` that get loaded as instructions for the agent. You can scaffold a new one with:
+Skills are markdown files in `~/.crof/skills/` or `<project>/.crof/skills/` that get loaded as instructions for the agent. Scaffold a new one with:
 
 ```bash
 crof skill new my-skill --project
-# or
-/skill new my-skill from inside the TUI
 ```
+
+Or from inside the TUI: `/skill new my-skill --project`
 
 ## LSP
 
@@ -93,4 +103,4 @@ If you have language servers installed (Pyright, typescript-language-server, etc
 
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE).
