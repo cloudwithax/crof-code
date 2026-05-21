@@ -1,12 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/crof-code-8A2BE2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgdmlld0JveD0iMCAwIDQwIDQwIj48Y2lyY2xlIGN4PSIyMCIgY3k9IjIwIiByPSIxNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOEEyQkVCIiBzdHJva2Utd2lkdGg9IjMiLz48cGF0aCBkPSJNMTIgMjBsMTYgME0yMCAxMnYxNiIgc3Ryb2tlPSIjOEEyQkVCIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjIwIiBjeT0iMjAiIHI9IjQiIGZpbGw9IiM4QTJCRUIiLz48L3N2Zz4=">
-    <img src="https://img.shields.io/badge/crof-code-8A2BE2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgdmlld0JveD0iMCAwIDQwIDQwIj48Y2lyY2xlIGN4PSIyMCIgY3k9IjIwIiByPSIxNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOEEyQkVCIiBzdHJva2Utd2lkdGg9IjMiLz48cGF0aCBkPSJNMTIgMjBsMTYgME0yMCAxMnYxNiIgc3Ryb2tlPSIjOEEyQkVCIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjIwIiBjeT0iMjAiIHI9IjQiIGZpbGw9IiM4QTJCRUIiLz48L3N2Zz4=" alt="crof-code">
-  </picture>
-</p>
-
-<p align="center">
-  <b>An extended coding agent built on crof.ai</b>
+  <img src="banner.png" alt="crof-code" width="600">
 </p>
 
 <p align="center">
