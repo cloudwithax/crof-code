@@ -25,13 +25,13 @@
 
 ## Features
 
-- **Textual TUI** — a proper terminal app instead of raw stdout. Streaming markdown, slash command autocomplete, the whole deal.
-- **MCP support** built in. Plug in any server that speaks the Model Context Protocol — web search, databases, internal APIs, whatever you have.
-- **Skills system** — drop a markdown file in `~/.crof/skills/` and the agent loads it as system context on startup.
-- **LSP integration** — starts your language servers automatically and checks for errors after every file edit. The agent fixes what it broke before you notice.
-- **Session management** — JSONL logs, full-text recall/search, message compaction, and session resume.
-- **Plan mode** — the agent can only read files and discuss approaches. No edits, no shell commands.
-- **YOLO mode** — skip confirmation prompts when you're feeling dangerous.
+- **Textual TUI.** A proper terminal app instead of raw stdout. Streaming markdown, slash command autocomplete, the whole deal.
+- **MCP support** built in. Plug in any server that speaks the Model Context Protocol: web search, databases, internal APIs, whatever you have.
+- **Skills system.** Drop a markdown file in `~/.crof/skills/` and the agent loads it as system context on startup.
+- **LSP integration.** Starts your language servers automatically and checks for errors after every file edit. The agent fixes what it broke before you notice.
+- **Session management.** JSONL logs, full-text recall/search, message compaction, and session resume.
+- **Plan mode.** The agent can only read files and discuss approaches. No edits, no shell commands.
+- **YOLO mode.** Skip confirmation prompts when you're feeling dangerous.
 
 ## Installation
 
@@ -74,7 +74,7 @@ For the full list, type `/help` in the TUI.
 
 Crof Code looks for config in standard XDG locations (`~/.config/crof/` on Linux, `~/Library/Application Support/crof/` on macOS). You can change most settings from within the session using slash commands.
 
-The agent also reads a `CROF.md` file in your project root if one exists — it injects the contents as system context so you can set project conventions and notes.
+The agent also reads a `CROF.md` file in your project root if one exists. It injects the contents as system context so you can set project conventions and notes.
 
 ## MCP Servers
 
@@ -103,4 +103,4 @@ If you have language servers installed (Pyright, typescript-language-server, etc
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT License. See [LICENSE](LICENSE).
